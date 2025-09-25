@@ -1,0 +1,81 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+  background-color: #fff; /* branco */
+  color: #000; /* preto */
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Título */
+h2 {
+  color: #007BFF; /* azul */
+  margin-bottom: 20px;
+}
+
+/* Formulário */
+form {
+  border: 2px solid #000; /* borda preta */
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Inputs */
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1.5px solid #007BFF; /* azul */
+  border-radius: 4px;
+  font-size: 14px;
+  color: #000;
+}
+
+/* Inputs ao focar */
+form input:focus {
+  border-color: #0056b3; /* azul escuro */
+  outline: none;
+  background-color: #e6f0ff;
+}
+
+/* Botão */
+form button {
+  background-color: #007BFF; /* azul */
+  color: #fff; /* branco */
+  border: none;
+  padding: 10px 25px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3; /* azul mais escuro */
+}
+
+/* Link */
+p a {
+  color: #007BFF;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
